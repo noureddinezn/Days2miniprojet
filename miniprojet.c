@@ -33,11 +33,11 @@ int main() {
                 scanf("%d", &quantite[nbrlivre]);
                 nbrlivre++;
             } else {
-                printf("Stock plein\n");
+                        printf("Stock plein\n");
             }
             break;
 
-        case 2: // Afficher
+        case 2: 
             if (nbrlivre == 0) {
                 printf("Aucun livre disponible\n");
             } else {
